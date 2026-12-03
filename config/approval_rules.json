@@ -1,0 +1,24 @@
+{
+  "specialist_role": "quote_specialist",
+  "specialist_only": {
+    "max_effective_discount_pct": 15,
+    "net_total_below": 25000
+  },
+  "regional_manager": {
+    "role": "regional_manager",
+    "max_effective_discount_pct": 25
+  },
+  "vp": {
+    "role": "vp_sales"
+  },
+  "line_review": {
+    "min_extraction_confidence": 0.85,
+    "max_stock_age_hours": 24
+  },
+  "data_freshness": {
+    "max_export_age_hours": 36
+  },
+  "duplicates": {
+    "window_hours": 24
+  }
+}
